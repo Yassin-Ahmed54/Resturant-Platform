@@ -12,7 +12,7 @@ body {
 main{
     height: 100vh;
     width: 100%;
-    background-image: url("Images/home_bg.jpeg");
+    background-image: url("home_bg.jpeg");
     background-size: cover;
     position: relative;
     display: flex;
@@ -259,7 +259,7 @@ h1{
 .section5{
     padding: 60px 0;
     width: 100%;
-    background-image: url("Images/daytime_bg.jpeg");
+    background-image: url("daytime_bg.jpeg");
     background-size: cover;
     display: flex;
     justify-content: space-evenly;
@@ -282,7 +282,7 @@ h1{
 .section6{
     padding: 60px 0;
     width: 100%;
-    background-image: url("Images/offer-background.jpg");
+    background-image: url("offer-background.jpg");
     background-size: cover;
     position: relative;
 }
